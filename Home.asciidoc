@@ -1,14 +1,20 @@
-<b>Issues labels</b>
-<ul>
-    <li>low priority bug – a bug that will be fixed in an appropriate time frame</li>
-    <li>normal priority bug – a bug that will be fixed after all high priority bugs have been addressed</li>
-    <li>high priority bug – a bug that is urgent and will be fixed immediately.</li>
-    <li>duplicate – a copy of an already existing ticket.</li>
-    <li>enhancement – an improvement of an existing functionality.</li>
-    <li>new functionality – a suggestion to build a new function.</li>
-    <li>help wanted – a ticket that does not submit a bug – a person who added it thought that it was a bug, but in fact the ticket only requires some clarification on the use of the system and after that it can be closed.</li>
-    <li>invalid – a bug that is absent within a current version of the system or was described incorrectly.</li>
-    <li>question – a ticket that does not describe a bug, but requires some explanation.</li>
-    <li>wontfix – usually it is something small and does not affect the functionality of the system.  Other case might be that it is not a bug, but a developer’s intended action.</li>
-    <li>long term – a status that will be used with other tickets ie [low priority bug, enhancement, new functionality, help wanted, question]</li>
-</ul>
+low priority bug – a bug that will be fixed in an appropriate time frame
+normal priority bug – a bug that will be fixed after all high priority bugs have been addressed
+
+high priority bug – a bug that is urgent and will be fixed immediately.
+
+duplicate – a copy of an already existing ticket.
+
+enhancement – an improvement of an existing functionality.
+
+new functionality – a suggestion to build a new function.
+
+help wanted – a ticket that does not submit a bug – a person who added it thought that it was a bug, but in fact the ticket only requires some clarification on the use of the system and after that it can be closed.
+
+invalid – a bug that is absent within a current version of the system or was described incorrectly.
+
+question – a ticket that does not describe a bug, but requires some explanation.
+
+wontfix – usually it is something small and does not affect the functionality of the system.  Other case might be that it is not a bug, but a developer’s intended action.
+
+long term – a status that will be used with other tickets ie [low priority bug, enhancement, new functionality, help wanted, question]
