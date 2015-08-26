@@ -1,20 +1,38 @@
-low priority bug – a bug that will be fixed in an appropriate time frame
-normal priority bug – a bug that will be fixed after all high priority bugs have been addressed
+Below we present the names and descriptions of the labels used to tag the issues. 
 
-high priority bug – a bug that is urgent and will be fixed immediately.
+Types:
 
-duplicate – a copy of an already existing ticket.
+Type::Bug - The issue was marked as a bug.
+Type::Enhancement -  The issue was marked as an enhancement of an existing functionality.
+Type::Wishlist - This issue was added to a wishlist to be fulfilled in the future. 
+Type::Discussion - The issue was marked as a discussion.
+Type::Question - The issue was marked as a question and shall be answered.
+Type::Invalid - The issue was marked as invalid [incorrectly described by the author].
+Type::Duplicate - This issue was marked as a duplicate.
+Type::Wontfix - The issue does not require any programming changes.
+Type::Refactoring - This issue was marked as concerning a part of the system that is soon to be refactored [written from scratch].
 
-enhancement – an improvement of an existing functionality.
+Additional marking:
 
-new functionality – a suggestion to build a new function.
+Label::UX - The issue was marked as concerning the User Experience, UX.
+Label::Design - The issue was  marked as concerning the system's appearance. 
+Label::Responsiveness - The issue was marked as concerning the system's responsiveness.
+Label::Logic - The issue was marked as concerning the operational logic of the system or its elements.
+Label::Core - The issue was marked as concerning the engine.
+Label::Module - The issue was marked as concerning a module of the system.
+Label::API - The issue was marked as concerning the system's API.
+Label::Portal - The issue was marked as concerning the portal.
+Label::Mobile - The issue was marked as concerning the mobile application.
+Label::Performance - The issue was marked as concerning the performance optimization.
+Label::MoreInfoRequired - The issue was marked as requiring more information from the author.
+Label::Security - The issue was marked as a security error.
+Label::OWASP - The issue was marked as the system's incompatibility with the OWASP standard.
+Label::WCAG - The issue was marked as the system's incompatibility with the WCAG standard.
+Label::W3C - The issue was marked as the system's incompatibility with the W3C standard.
 
-help wanted – a ticket that does not submit a bug – a person who added it thought that it was a bug, but in fact the ticket only requires some clarification on the use of the system and after that it can be closed.
+Priority marking:
 
-invalid – a bug that is absent within a current version of the system or was described incorrectly.
-
-question – a ticket that does not describe a bug, but requires some explanation.
-
-wontfix – usually it is something small and does not affect the functionality of the system.  Other case might be that it is not a bug, but a developer’s intended action.
-
-long term – a status that will be used with other tickets ie [low priority bug, enhancement, new functionality, help wanted, question]
+Priority::Low - This issue has been given low priority [estimated waiting time to close the issue is from 8 to 24 weeks].
+Priority::Normal - This issue has been given normal priority [estimated waiting time to close the issue is from 2 to 8 weeks].
+Priority::High - This issue has been given high priority [estimated waiting time to close the issue is from 1 to 2 weeks].
+Priority::Top - This issue has been given top priority [estimated waiting time to close the issue is under 1 week].
