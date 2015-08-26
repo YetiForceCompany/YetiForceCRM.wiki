@@ -1,4 +1,6 @@
-Below we present the names and descriptions of the labels used to tag the issues. 
+Below we present the names and descriptions of the labels used to tag the issues.
+
+
 
 Types:
 
@@ -19,6 +21,7 @@ Type::Duplicate - This issue was marked as a duplicate.
 Type::Wontfix - The issue does not require any programming changes.
 
 Type::Refactoring - This issue was marked as concerning a part of the system that is soon to be refactored [written from scratch].
+
 
 
 Additional marking:
@@ -52,6 +55,7 @@ Label::OWASP - The issue was marked as the system's incompatibility with the OWA
 Label::WCAG - The issue was marked as the system's incompatibility with the WCAG standard.
 
 Label::W3C - The issue was marked as the system's incompatibility with the W3C standard.
+
 
 
 Priority marking:
