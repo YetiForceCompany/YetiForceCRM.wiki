@@ -50,6 +50,8 @@ Label::MoreInfoRequired - The issue was marked as requiring more information fro
 
 Label::Security - The issue was marked as a security error.
 
+Label::Translations - The issue was marked as concerning translations.
+
 Label::OWASP - The issue was marked as the system's incompatibility with the OWASP standard.
 
 Label::WCAG - The issue was marked as the system's incompatibility with the WCAG standard.
