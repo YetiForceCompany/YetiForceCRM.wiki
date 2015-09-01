@@ -22,6 +22,8 @@ Type::Wontfix - The issue does not require any programming changes.
 
 Type::Refactoring - This issue was marked as concerning a part of the system that is soon to be refactored [written from scratch].
 
+Type::VerificationRequred - The issue requires verification.
+
 
 
 Additional marking:
