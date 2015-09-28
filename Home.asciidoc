@@ -64,7 +64,7 @@ Label::W3C - The issue was marked as the system's incompatibility with the W3C s
 
 Priority marking:
 
-Priority::Low - This issue has been given low priority [estimated waiting time to close the issue is from 8 to 24 weeks].
+Priority::Low - This issue has been given low priority [estimated waiting time to close the issue is 8+ weeks].
 
 Priority::Normal - This issue has been given normal priority [estimated waiting time to close the issue is from 2 to 8 weeks].
 
