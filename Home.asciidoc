@@ -24,6 +24,8 @@ Type::Refactoring - This issue was marked as concerning a part of the system tha
 
 Type::VerificationRequred - The issue requires verification.
 
+Type::Announcement - The issue is an announcement.
+
 
 
 Additional marking:
